@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DAHAGA! — Stay In A Good Mood Everyday | Katalog Menu Resmi</title>
+  <meta
+    name="description"
+    content="Katalog menu digital resmi DAHAGA! — Stay In A Good Mood Everyday. Eksplor Tea Series & Coffee Series mulai Rp 8.000, info Member Rp 5.000/3 bulan, serta link ShopeeFood, GrabFood, dan Instagram."
+  />
+
+  <!-- Google Fonts: Anton (Display Tebal), Fraunces (Judul Elegan), Plus Jakarta Sans (Teks Utama) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anton&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Lenis Official Smooth Scroll CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.css" />
+
+  <!-- File CSS Utama -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Aksen Garis Kotak-Kotak Retro Khas Papan Menu DAHAGA! -->
+  <div class="retro-top-strip" aria-hidden="true"></div>
+
+  <!-- ================= HEADER / NAVBAR ================= -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#showcase" class="brand-logo" aria-label="DAHAGA! Beranda">
+        <span class="brand-mascot-mini" id="nav-mascot"></span>
+        <span class="brand-text-wrap">
+          <span class="brand-title">DAHAGA!</span>
+          <span class="brand-sub">STAY IN A GOOD MOOD</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigasi Utama">
+        <a href="#showcase" class="nav-link active">Showcase</a>
+        <a href="#menu" class="nav-link">Daftar Menu</a>
+        <a href="#kustomisasi" class="nav-link">Ukuran &amp; Manis</a>
+        <a href="#member" class="nav-link">Member</a>
+        <a href="#sosmed" class="nav-link">Sosmed &amp; Link</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#sosmed" class="btn-pill btn-accent">Link Pesan &amp; Sosmed</a>
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-label="Buka menu navigasi"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Drawer Navigasi Khusus HP -->
+    <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+      <a href="#showcase" class="mobile-nav-link">Showcase Rasa</a>
+      <a href="#menu" class="mobile-nav-link">Katalog Menu (11 Varian)</a>
+      <a href="#kustomisasi" class="mobile-nav-link">Ukuran, Add-On &amp; Level Manis</a>
+      <a href="#member" class="mobile-nav-link">Info Member Rp 5.000</a>
+      <a href="#sosmed" class="mobile-nav-link">Instagram, ShopeeFood &amp; GrabFood</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= SECTION 1: HERO INTERACTIVE SHOWCASE ================= -->
+    <!-- Mengadaptasi efek Swipe / Drag Flavor Switcher dari video referensi -->
+    <section class="hero-showcase" id="showcase" aria-label="Showcase Menu Interaktif">
+      <!-- Pendaran aura lembut sesuai rasa aktif di atas latar #FFFFFF -->
+      <div class="hero-ambient-glow" id="hero-ambient-glow" aria-hidden="true"></div>
+
+      <!-- Teks Watermark Raksasa yang Bergeser Kinetik Saat Ganti Rasa -->
+      <div class="hero-watermark-track" aria-hidden="true">
+        <span class="hero-watermark" id="hero-watermark">THAI TEA</span>
+      </div>
+
+      <div class="container hero-grid">
+        <!-- KOLOM KIRI: Detail Rasa & Harga -->
+        <div class="hero-info-col" id="hero-info-col">
+          <div class="hero-meta-row">
+            <span class="hero-index" id="hero-index">01</span>
+            <span class="hero-meta-divider"></span>
+            <span class="hero-series-tag" id="hero-series-tag">TEA SERIES</span>
+            <span class="hero-badge-pill" id="hero-badge-pill">Best Value</span>
+          </div>
+
+          <h1 class="hero-drink-title" id="hero-drink-title">Thai Tea</h1>
+          <p class="hero-mood-line" id="hero-mood-line">KLASIK OTENTIK PENYEGAR MOOD.</p>
+          <p class="hero-drink-desc" id="hero-drink-desc">
+            Seduhan daun teh hitam khas Thailand berpadu susu kental creamy yang harum, pekat, dan menyegarkan di setiap tegukan.
+          </p>
+
+          <div class="hero-notes" id="hero-notes">
+            <!-- Diisi otomatis dari menu-data.js -->
+          </div>
+
+          <!-- Ringkasan Harga Katalog -->
+          <div class="hero-price-strip" id="hero-price-strip">
+            <!-- Diisi otomatis sesuai menu aktif -->
+          </div>
+        </div>
+
+        <!-- PANGGUNG TENGAH: Cup Melayang + Garnis Parallax (Bisa Swipe Jari / Drag Mouse) -->
+        <div
+          class="hero-stage"
+          id="hero-stage"
+          tabindex="0"
+          role="region"
+          aria-label="Geser ke kiri atau kanan untuk mengganti varian minuman"
+        >
+          <!-- Pedestal Lingkaran Lembut #D6D1C0 -->
+          <div class="stage-halo" aria-hidden="true"></div>
+
+          <!-- Tombol Navigasi Kiri / Kanan -->
+          <button type="button" class="stage-arrow prev" id="hero-prev" aria-label="Menu sebelumnya">
+            &#8592;
+          </button>
+          <button type="button" class="stage-arrow next" id="hero-next" aria-label="Menu berikutnya">
+            &#8594;
+          </button>
+
+          <!-- Elemen Garnis Melayang (Parallax) -->
+          <div class="floating-garnishes" id="hero-garnishes" aria-hidden="true">
+            <div class="garnish-item g-pos-1" data-depth="28"></div>
+            <div class="garnish-item g-pos-2" data-depth="-22"></div>
+            <div class="garnish-item g-pos-3" data-depth="34"></div>
+            <div class="garnish-item g-pos-4" data-depth="-18"></div>
+          </div>
+
+          <!-- Cup Utama -->
+          <div class="hero-cup-holder" id="hero-cup-holder">
+            <!-- SVG Cup dirender oleh visuals.js -->
+          </div>
+
+          <div class="swipe-hint-mobile" aria-hidden="true">
+            <span>&larr; Geser untuk eksplor rasa &rarr;</span>
+          </div>
+        </div>
+
+        <!-- KOLOM KANAN: Kartu Simulasi Selera & Estimasi Harga (Latar #D6D1C0) -->
+        <aside class="hero-spec-card" aria-label="Cek Simulasi Harga & Selera">
+          <div class="spec-card-header">
+            <span class="spec-eyebrow">CEK HARGA &amp; TAKARAN</span>
+            <h2 class="spec-title">Racik Seleramu</h2>
+          </div>
+
+          <!-- Pilihan Ukuran -->
+          <div class="spec-group" id="spec-size-group">
+            <span class="spec-label">Ukuran Cup</span>
+            <div class="spec-pills" id="sim-size-options">
+              <button type="button" class="spec-pill" data-size="S">S (Small)</button>
+              <button type="button" class="spec-pill active" data-size="L">L (Large)</button>
+            </div>
+          </div>
+
+          <!-- Pilihan Status Member -->
+          <div class="spec-group">
+            <span class="spec-label">Tipe Harga</span>
+            <div class="spec-pills" id="sim-member-options">
+              <button type="button" class="spec-pill active" data-member="false">Reguler</button>
+              <button type="button" class="spec-pill member-pill-btn" data-member="true">Member</button>
+            </div>
+          </div>
+
+          <!-- Pilihan Level Manis -->
+          <div class="spec-group">
+            <div class="spec-label-flex">
+              <span class="spec-label">Sweetness Level</span>
+              <span class="spec-value-tag" id="sim-sweet-label">50% • Normal</span>
+            </div>
+            <div class="sweet-dots-row" id="sim-sweet-options">
+              <button type="button" class="sweet-chip" data-sweet="0">0%</button>
+              <button type="button" class="sweet-chip" data-sweet="25">25%</button>
+              <button type="button" class="sweet-chip active" data-sweet="50">50%</button>
+              <button type="button" class="sweet-chip" data-sweet="75">75%</button>
+              <button type="button" class="sweet-chip" data-sweet="100">100%</button>
+            </div>
+          </div>
+
+          <!-- Pilihan Add On Cream Cheese -->
+          <div class="spec-group">
+            <span class="spec-label">Add-On Topping</span>
+            <button type="button" class="addon-toggle-btn" id="sim-addon-btn" aria-pressed="false">
+              <span class="addon-check" id="sim-addon-check">&#10003;</span>
+              <span class="addon-info">
+                <strong>Cream Cheese</strong>
+                <small>+ Rp. 3.000</small>
+              </span>
+            </button>
+          </div>
+
+          <!-- Hasil Estimasi Harga (Murni Katalog Informasi, Tanpa Checkout) -->
+          <div class="spec-estimate-box">
+            <div class="estimate-left">
+              <span class="estimate-caption">Estimasi Harga Menu</span>
+              <strong class="estimate-price" id="sim-total-price">Rp. 10.000</strong>
+              <span class="estimate-note" id="sim-price-note">Ukuran Large • Harga Reguler</span>
+            </div>
+            <a href="#menu" class="estimate-catalog-link">Semua Menu &darr;</a>
+          </div>
+        </aside>
+
+        <!-- DOCK PEMILIH 11 RASA (Tepat di bawah Cup baik di Desktop maupun HP) -->
+        <div class="hero-dock-wrap">
+          <div class="hero-dock-bar">
+            <div class="dock-counter">
+              <strong id="dock-current">01</strong>
+              <span>/ 11</span>
+            </div>
+
+            <div class="dock-thumbs" id="hero-dock-thumbs" role="tablist" aria-label="Pilih Varian Minuman">
+              <!-- Thumbnail bulat 11 menu dirender otomatis -->
+            </div>
+
+            <div class="dock-drag-hint">
+              <span>GESER / KLIK RASA</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SECTION 2: THE MENU (KATALOG LENGKAP) ================= -->
+    <!-- Latar belakang #FFFFFF bersih & Latar setiap barang/kartu #D6D1C0 -->
+    <section class="catalog-section" id="menu">
+      <div class="container">
+        <div class="catalog-header">
+          <div class="catalog-title-block">
+            <span class="section-eyebrow" data-gsap-fade>DAHAGA! OFFICIAL CATALOG</span>
+            <h2 class="editorial-giant-title" data-gsap-words>THE MENU</h2>
+            <p class="catalog-subtitle" data-gsap-fade>
+              Pilih kesegaran favoritmu dari <strong>Tea Series</strong> &amp; <strong>Coffee Series</strong>.
+              Klik kartu mana saja untuk melihat tampilan detailnya di panggung showcase.
+            </p>
+          </div>
+
+          <!-- Tombol Filter Kategori -->
+          <div class="catalog-filters" data-gsap-fade role="tablist" aria-label="Filter Kategori Menu">
+            <button type="button" class="filter-btn active" data-filter="all">
+              Semua Menu <span class="count-badge">11</span>
+            </button>
+            <button type="button" class="filter-btn" data-filter="tea">
+              Tea Series &#127811; <span class="count-badge">6</span>
+            </button>
+            <button type="button" class="filter-btn" data-filter="coffee">
+              Coffee Series &#9749; <span class="count-badge">5</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Grid Kartu Menu Berlatar #D6D1C0 -->
+        <div class="menu-grid" id="menu-grid">
+          <!-- 11 Kartu Menu dirender otomatis oleh app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SECTION 3: UKURAN, ADD-ON, SWEETNESS & MEMBER ================= -->
+    <!-- Mengadaptasi bagian bawah papan menu DAHAGA! & Bento Grid bernomor di video -->
+    <section class="custom-section" id="kustomisasi">
+      <div class="container">
+        <div class="custom-heading">
+          <span class="section-eyebrow" data-gsap-fade>STAY IN A GOOD MOOD EVERYDAY</span>
+          <h2 class="editorial-big-title" data-gsap-words>SESUAIKAN DENGAN MOOD KAMU</h2>
+        </div>
+
+        <div class="bento-grid">
+          <!-- KARTU 01: PILIH UKURAN -->
+          <article class="bento-card" data-motion-card="bento">
+            <span class="bento-num">01</span>
+            <div class="bento-top">
+              <span class="bento-tag">PILIH UKURAN</span>
+              <h3 data-gsap-words>Small atau Large</h3>
+              <p>Tea Series tersedia dalam 2 pilihan ukuran cup sesuai porsi dahagamu, sementara Coffee Series hadir dalam cup es kopi pas.</p>
+            </div>
+            <div class="size-visual-box" aria-hidden="true">
+              <div class="cup-outline-item small">
+                <svg viewBox="0 0 60 76" class="size-icon-svg">
+                  <rect x="10" y="10" width="40" height="7" rx="3" fill="none" stroke="#1E1B18" stroke-width="3"/>
+                  <path d="M14,17 L20,64 L40,64 L46,17 Z" fill="rgba(255,255,255,0.45)" stroke="#1E1B18" stroke-width="3"/>
+                </svg>
+                <strong>S</strong>
+                <span>SMALL</span>
+              </div>
+              <div class="cup-outline-item large">
+                <svg viewBox="0 0 64 92" class="size-icon-svg">
+                  <rect x="10" y="8" width="44" height="7" rx="3" fill="none" stroke="#1E1B18" stroke-width="3"/>
+                  <path d="M14,15 L21,80 L43,80 L50,15 Z" fill="rgba(255,255,255,0.65)" stroke="#1E1B18" stroke-width="3"/>
+                </svg>
+                <strong>L</strong>
+                <span>LARGE</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- KARTU 02: ADD ON CREAM CHEESE -->
+          <article class="bento-card" data-motion-card="bento">
+            <span class="bento-num">02</span>
+            <div class="bento-top">
+              <span class="bento-tag">ADD ON FAVORIT</span>
+              <h3 data-gsap-words>Cream Cheese</h3>
+              <p>Tambahkan sensasi krim keju lembut nan gurih di atas minuman Tea Series atau Coffee Series pilihanmu.</p>
+            </div>
+            <div class="addon-showcase-box">
+              <div class="cream-cheese-art" aria-hidden="true">
+                <svg viewBox="0 0 110 82">
+                  <ellipse cx="55" cy="54" rx="42" ry="18" fill="#EAE5D7" stroke="#1E1B18" stroke-width="2.2"/>
+                  <path d="M13,48 C13,68 97,68 97,48 L92,62 C90,74 20,74 18,62 Z" fill="#FFFFFF" stroke="#1E1B18" stroke-width="2.2"/>
+                  <path d="M22,46 C24,30 44,24 55,18 C66,24 86,30 88,46 C80,56 30,56 22,46 Z" fill="#FFFDF8" stroke="#1E1B18" stroke-width="2.2"/>
+                  <path d="M38,38 C46,43 64,43 72,36 M45,29 C52,33 60,33 65,28" fill="none" stroke="#CFC7B2" stroke-width="2.4" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <div class="addon-price-tag">
+                <span>Hanya tambah</span>
+                <strong>Rp. 3.000</strong>
+              </div>
+            </div>
+          </article>
+
+          <!-- KARTU 03: SWEETNESS LEVEL (INTERAKTIF) -->
+          <article class="bento-card bento-wide" data-motion-card="bento">
+            <span class="bento-num">03</span>
+            <div class="bento-top">
+              <span class="bento-tag">TAKARAN GULA</span>
+              <h3 data-gsap-words>Sweetness Level (0% – 100%)</h3>
+              <p>Klik titik takaran di bawah untuk melihat panduan tingkat kemanisan di DAHAGA!:</p>
+            </div>
+
+            <div class="sweetness-meter" id="bento-sweetness-meter">
+              <div class="meter-track-line" aria-hidden="true">
+                <div class="meter-track-fill" id="meter-track-fill"></div>
+              </div>
+              <div class="meter-stops">
+                <button type="button" class="meter-stop" data-idx="0">
+                  <span class="stop-dot"></span>
+                  <strong>0%</strong>
+                  <small>No Sugar</small>
+                </button>
+                <button type="button" class="meter-stop" data-idx="1">
+                  <span class="stop-dot"></span>
+                  <strong>25%</strong>
+                  <small>Less Sugar</small>
+                </button>
+                <button type="button" class="meter-stop active" data-idx="2">
+                  <span class="stop-dot"></span>
+                  <strong>50%</strong>
+                  <small>Normal</small>
+                </button>
+                <button type="button" class="meter-stop" data-idx="3">
+                  <span class="stop-dot"></span>
+                  <strong>75%</strong>
+                  <small>Sweet</small>
+                </button>
+                <button type="button" class="meter-stop" data-idx="4">
+                  <span class="stop-dot"></span>
+                  <strong>100%</strong>
+                  <small>Very Sweet</small>
+                </button>
+              </div>
+              <p class="meter-desc-box" id="bento-sweet-desc">
+                <strong>50% (Normal):</strong> Takaran pas rekomendasi barista DAHAGA!
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <!-- KARTU SPESIAL 04: DAHAGA! MEMBER CLUB -->
+        <div class="member-banner-card" id="member" data-motion-card="member">
+          <div class="member-mascot-col" id="member-mascot-slot">
+            <!-- Maskot penuh dirender oleh visuals.js -->
+          </div>
+
+          <div class="member-copy-col">
+            <div class="member-pill-badge">PROMO KEANGGOTAAN RESMI</div>
+            <h3 data-gsap-words>Daftar Member DAHAGA! Mulai <span class="member-price-highlight">Rp. 5.000,00</span></h3>
+            <p>
+              Berlaku selama <strong>3 Bulan</strong> penuh! Hanya dengan mendaftar member satu kali,
+              kamu langsung menikmati harga khusus Member di hampir seluruh menu favorit:
+            </p>
+            <ul class="member-perks">
+              <li>
+                <strong>Tea Series Ukuran Large (L):</strong> Dari Rp 12.000 jadi hanya <strong>Rp 10.000</strong>
+                <em>(Green Tea, Milk Tea, Taro, Milo, Oreo)</em>
+              </li>
+              <li>
+                <strong>Coffee Series Hemat Rp 5.000 – Rp 6.000/cup:</strong> Es Kopi Susu, Spanish Latte &amp; Aren Latte dari Rp 18.000 jadi <strong>Rp 12.000</strong>; Moccachino dari Rp 20.000 jadi <strong>Rp 15.000</strong>!
+              </li>
+            </ul>
+          </div>
+
+          <div class="member-stamp-col">
+            <div class="member-price-ticket">
+              <span class="ticket-top">BIAYA DAFTAR MULAI</span>
+              <strong class="ticket-price">Rp 5.000</strong>
+              <span class="ticket-valid">Masa Aktif 3 Bulan</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= KINETIC INFINITE FLAVOR MARQUEE ================= -->
+    <!-- Efek teks berjalan kinetik seperti detik akhir video referensi -->
+    <section class="marquee-section" aria-label="Varian Rasa DAHAGA!">
+      <div class="marquee-track">
+        <div class="marquee-content" id="marquee-row-1"></div>
+        <div class="marquee-content" id="marquee-row-1-clone" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- ================= SECTION 4: SOSMED & LINK PLATFORM ONLINE ================= -->
+    <section class="social-order-section" id="sosmed">
+      <div class="container">
+        <div class="social-header">
+          <span class="section-eyebrow" data-gsap-fade>TEMUKAN DAHAGA! DI INTERNET</span>
+          <h2 class="editorial-big-title" data-gsap-words>IKUTI SOSMED &amp; KUNJUNGI TOKO ONLINE KAMI</h2>
+          <p data-gsap-fade>
+            Website ini merupakan katalog menu resmi <strong>DAHAGA!</strong>.
+            Untuk update promo terbaru atau pemesanan lewat aplikasi pesan-antar favoritmu, klik kanal resmi di bawah ini:
+          </p>
+        </div>
+
+        <div class="channel-cards-grid">
+          <!-- Instagram -->
+          <a
+            href="https://www.instagram.com/dahaga_indonesia?lqvp=Y3Q3aXlvNnNmcDh2"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="channel-card"
+            data-motion-card="channel"
+          >
+            <div class="channel-icon ig-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2.5" y="2.5" width="19" height="19" rx="5"/>
+                <circle cx="12" cy="12" r="4.2"/>
+                <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/>
+              </svg>
+            </div>
+            <div class="channel-body">
+              <span class="channel-type">INSTAGRAM RESMI</span>
+              <h3>@dahaga_indonesia</h3>
+              <p>Lihat keseruan harian, info lokasi outlet, dan promo terbaru DAHAGA!</p>
+            </div>
+            <span class="channel-cta">Buka Instagram &nearr;</span>
+          </a>
+
+          <!-- ShopeeFood -->
+          <a
+            href="https://shopee.co.id/universal-link/now-food/shop/22670815?deep_and_deferred=1&amp;shareChannel=copy_link"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="channel-card"
+            data-motion-card="channel"
+          >
+            <div class="channel-icon shopee-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M6 7h12l-1.2 13.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8L6 7Z"/>
+                <path d="M9 7V5.5a3 3 0 0 1 6 0V7"/>
+                <path d="M9.8 11.5c0 1.4 4.4 1.2 4.4 2.8 0 1.2-1.1 1.9-2.2 1.9-1.1 0-2-.5-2.3-1.2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="channel-body">
+              <span class="channel-type">OFFICIAL DELIVERY LINK</span>
+              <h3>ShopeeFood</h3>
+              <p>Buka halaman merchant resmi DAHAGA! langsung di aplikasi ShopeeFood.</p>
+            </div>
+            <span class="channel-cta">Buka ShopeeFood &nearr;</span>
+          </a>
+
+          <!-- GrabFood -->
+          <a
+            href="https://app.grab.com/s/aX7MXNPm"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="channel-card"
+            data-motion-card="channel"
+          >
+            <div class="channel-icon grab-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="9.2"/>
+                <path d="M15.2 9.4A4 4 0 1 0 16 12h-4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div class="channel-body">
+              <span class="channel-type">OFFICIAL DELIVERY LINK</span>
+              <h3>GrabFood</h3>
+              <p>Temukan menu segar Tea Series &amp; Coffee Series DAHAGA! lewat GrabFood.</p>
+            </div>
+            <span class="channel-cta">Buka GrabFood &nearr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="footer-banner-ribbon">
+      <span>&#127811; DAHAGA! &bull; STAY IN A GOOD MOOD EVERYDAY &#127811;</span>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 <strong>DAHAGA!</strong> &mdash; Katalog Digital Minuman Tea Series &amp; Coffee Series.</p>
+      <a href="#top" class="back-to-top">Kembali ke Atas &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Modal Ringkas Detail Menu (muncul opsional saat tombol info kartu diklik) -->
+  <div class="detail-modal-backdrop" id="detail-modal" aria-hidden="true">
+    <div class="detail-modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button type="button" class="modal-close-btn" id="modal-close-btn" aria-label="Tutup detail">&times;</button>
+      <div class="modal-cup-preview" id="modal-cup-preview"></div>
+      <div class="modal-info-body">
+        <span class="modal-series-pill" id="modal-series-pill">TEA SERIES</span>
+        <h3 id="modal-title">Thai Tea</h3>
+        <p id="modal-desc"></p>
+        <div class="modal-prices" id="modal-prices"></div>
+        <div class="modal-actions">
+          <button type="button" class="btn-pill btn-accent" id="modal-to-showcase">
+            Tampilkan di Showcase Atas &uarr;
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Library Animasi Modern (CDN): GSAP + ScrollTrigger, Lenis Smooth Scroll, & Motion -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/motion@11.11.13/dist/motion.js"></script>
+
+  <!-- Script Urutan: Data Menu -> Engine Visual -> Engine Animasi -> Interaksi Aplikasi -->
+  <script src="js/menu-data.js"></script>
+  <script src="js/visuals.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
